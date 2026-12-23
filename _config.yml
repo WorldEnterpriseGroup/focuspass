@@ -1,0 +1,6 @@
+# GitHub Pages publishes the whole branch; keep repository files off the public site.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - scripts
