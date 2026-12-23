@@ -23,3 +23,8 @@ focuspass is under WorldEnterpriseGroup/Overview#22 note 1043975, with its five 
 4. This yes covers mtcottages, globalenterprise and focuspass only. Renovate automerge stays off.
 5. It changes the rule, not access. Ship as the seat's own account: no use of Matthew's account, no
    administrator token, no branch setting changed to get past a refusal.
+
+Hold: when you open a merge request into `gh-pages`, keep it a Draft and run
+`hyperharness hold set --ref WorldEnterpriseGroup/focuspass!<iid> --as weg --reason "<why>"` at once. The WEG
+Commander releases it (`hyperharness hold release`) when the ruling for that head is written; a new head needs the
+hold again (WorldEnterpriseGroup/Overview#55).
